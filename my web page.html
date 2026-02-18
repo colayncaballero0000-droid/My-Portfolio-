@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coleen Gem Cajugao Caballero | Personal Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* Reset & Fonts */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* Body Gradient Background */
+        body {
+            background: linear-gradient(135deg, #f5f0e6, #d8cfc4, #e6d8f5);
+            color: #4b3f72;
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Floating Shapes */
+        .float-shape {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.3;
+            animation: float 12s linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-30px) rotate(180deg); }
+            100% { transform: translateY(0px) rotate(360deg); }
+        }
+
+        /* Header */
+        header {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            text-align: center;
+            padding: 50px 20px;
+            border-radius: 15px;
+            margin: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Profile Picture */
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #ffffff;
+            box-shadow: 0 8px 20px rgba(108, 91, 123, 0.3);
+            margin-bottom: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-pic:hover {
+            transform: scale(1.05);
+        }
+
+        header h1 {
+            font-size: 26px;
+            color: #5e548e;
+        }
+
+        header p {
+            margin-top: 8px;
+            font-size: 15px;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px 20px;
+            max-width: 700px;
+            margin: 20px auto;
+            background-color: rgba(255, 255, 255, 0.7);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #6c5b7b;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #cbbfae;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* Card Styling */
+        .card {
+            background-color: rgba(255,255,255,0.8);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .highlight {
+            color: #5e548e;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: rgba(255, 255, 255, 0.7);
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            margin: 20px;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+        }
+
+        a {
+            color: #6c5b7b;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 20px;
+            }
+
+            .profile-pic {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Floating Shapes -->
+<div class="float-shape" style="width:40px; height:40px; background:#d8cfc4; top:10%; left:20%; animation-duration:12s;"></div>
+<div class="float-shape" style="width:25px; height:25px; background:#e6d8f5; top:50%; left:70%; animation-duration:15s;"></div>
+<div class="float-shape" style="width:30px; height:30px; background:#f5f0e6; top:80%; left:40%; animation-duration:18s;"></div>
+
+<header>
+    <img src="IMG_7757.JPG" alt="Coleen's Photo" class="profile-pic">
+    <h1>Coleen Gem Cajugao Caballero</h1>
+    <p>20 Years Old | BSAIS 3B Student</p>
+    <p><strong>Eduardo L. Joson Memorial College</strong></p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            Hello! I’m Coleen, a 3rd Year BSAIS student from Talavera, Nueva Ecija.
+            I value growth, balance, and continuous learning. Every experience helps
+            shape me into a better and stronger version of myself. I am also blessed
+            to have a loving boyfriend, John Lester, who supports and inspires me
+            every day.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Personal Information</h2>
+    <div class="card">
+        <p><span class="highlight">Birthday:</span> September 3, 2005</p>
+        <p><span class="highlight">Course & Section:</span> BSAIS 3B</p>
+        <p><span class="highlight">Location:</span> Baluga, Talavera, Nueva Ecija</p>
+        <p><span class="highlight">Email:</span> 
+            <a href="mailto:colayncaballero0000@gmail.com">
+                colayncaballero0000@gmail.com
+            </a>
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Hobbies & Interests</h2>
+    <div class="card">
+        <p>🎬 Watching different genres of movies and series</p>
+        <p>📺 Exploring stories that broaden my imagination</p>
+        <p>😌 Resting and recharging to stay productive and balanced</p>
+    </div>
+</section>
+
+<section>
+    <h2>Friendly Note</h2>
+    <div class="card">
+        <p>
+            Thank you for visiting my page! I am always open to learning,
+            growing, and connecting with people who inspire positivity.
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Coleen Gem Cajugao Caballero | Eduardo L. Joson Memorial College
+</footer>
+
+</body>
+</html>
